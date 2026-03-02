@@ -1,0 +1,12 @@
+mar 01, 2026 6:43:21 P. M. hudson.remoting.Launcher createEngine
+INFORMACIÓN: Setting up agent: AGENTE_RETO
+mar 01, 2026 6:43:21 P. M. hudson.remoting.Engine startEngine
+INFORMACIÓN: Using Remoting version: 3352.v17a_fb_4b_2773f
+mar 01, 2026 6:43:21 P. M. org.jenkinsci.remoting.engine.WorkDirManager initializeWorkDir
+INFORMACIÓN: Using E:\002_CURSOS\RETOS\RETO2\RETO_QA_AUTOMATIZADOR\reto2_jenkins\remoting as a remoting work directory
+mar 01, 2026 6:43:21 P. M. hudson.remoting.Launcher$CuiListener status
+INFORMACIÓN: WebSocket connection open
+mar 01, 2026 6:43:21 P. M. hudson.remoting.Launcher$CuiListener status
+INFORMACIÓN: Connected
+mar 01, 2026 6:50:43 P. M. org.jvnet.winp.Native loadByUrl
+ADVERTENCIA: DLL and EXE are inconsistently present on disk

@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","10759","test_producto_registro[chromium]","","2026-03-01","passed","2026-03-01","","test_playwright_registro","",""
+"","15170","test_producto_eliminacion[chromium]","","2026-03-01","passed","2026-03-01","","test_playwright_eliminacion","",""

@@ -1,0 +1,1 @@
+[{"uid":"fe7016ca37e418ee","name":"test_producto_registro[chromium]","time":{"start":1772418518976,"stop":1772418529735,"duration":10759},"status":"passed","severity":"critical"},{"uid":"66f62acddcfe7e4c","name":"test_producto_eliminacion[chromium]","time":{"start":1772418503556,"stop":1772418518726,"duration":15170},"status":"passed","severity":"critical"}]

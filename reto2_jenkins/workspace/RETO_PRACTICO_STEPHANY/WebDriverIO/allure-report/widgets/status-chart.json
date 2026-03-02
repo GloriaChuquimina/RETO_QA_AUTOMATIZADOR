@@ -1,0 +1,1 @@
+[{"uid":"d4af07cfa768e38c","name":"Envio de Mensajes","time":{"start":1772418227411,"stop":1772418233385,"duration":5974},"status":"passed","severity":"normal"},{"uid":"9ced0f562fa37308","name":"Registro de Usuario","time":{"start":1772418202776,"stop":1772418227408,"duration":24632},"status":"broken","severity":"critical"}]
