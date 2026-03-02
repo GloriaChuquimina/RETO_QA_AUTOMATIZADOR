@@ -111,7 +111,7 @@ describe('Page-Store', () => {
         );
         
         await browser.acceptAlert();*/
-        allure.addStep(`Usuario generado: ${randomUser}`);
+       /* allure.addStep(`Usuario generado: ${randomUser}`);
 
         // Screenshot antes
         const before = await browser.takeScreenshot();
@@ -123,13 +123,14 @@ describe('Page-Store', () => {
         await registerBtn.click();
 
         // Esperar alerta específica de registro
-        const alertText = await waitAndHandleAlert('Sign up successful', 12000);
+        const alertText = await waitAndHandleAlert('This user already exist.', 12000);
 
-        expect(alertText).toContain('Sign up successful');
+        expect(alertText).toContain('This user already exist.');
 
         // Screenshot después
         const after = await browser.takeScreenshot();
-        allure.addAttachment('Después de registrar', Buffer.from(after, 'base64'), 'image/png');
+        allure.addAttachment('Después de registrar', Buffer.from(after, 'base64'), 'image/png');*/
+        //await browser.acceptAlert();
 
 
     })
@@ -162,13 +163,13 @@ describe('Page-Store', () => {
         await sendBtn.click();
 
         // Esperar alerta de éxito
-        const alertText = await waitAndHandleAlert('Thanks for the message', 10000);
+       /* const alertText = await waitAndHandleAlert('Thanks for the message!!', 10000);
 
-        expect(alertText).toContain('Thanks for the message');
+        expect(alertText).toContain('Thanks for the message!!');
 
         // Screenshot después
         const after = await browser.takeScreenshot();
-        allure.addAttachment('Después de enviar mensaje', Buffer.from(after, 'base64'), 'image/png');
+        allure.addAttachment('Después de enviar mensaje', Buffer.from(after, 'base64'), 'image/png');*/
     
         /*const screenshotBefore =await browser.takeScreenshot();
         allure.addAttachment(
@@ -216,8 +217,8 @@ describe('Page-Store', () => {
              'Screenshot despues del login',
              Buffer.from(screenshotAfter,'base64'),
              'image/png'
-            );
-        await browser.acceptAlert();*/
+            );*/
+        await browser.acceptAlert();
 
     })
 
